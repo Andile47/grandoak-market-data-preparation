@@ -1,0 +1,163 @@
+[
+  {
+    "Product_ID":"P001",
+    "Product Name":"White Maize Meal 5kg",
+    "Category":"Groceries",
+    "Unit Price":64.99,
+    "Supplier":"Ubuntu Wholesale"
+  },
+  {
+    "Product_ID":"P002",
+    "Product Name":"Long Grain Rice 2kg",
+    "Category":"GROCERIES",
+    "Unit Price":42.99,
+    "Supplier":"Cape Trade Partners"
+  },
+  {
+    "Product_ID":"P003",
+    "Product Name":"Sunflower Oil 2L",
+    "Category":"Groceries",
+    "Unit Price":69.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P004",
+    "Product Name":"Brown Bread 700g",
+    "Category":"Groceries",
+    "Unit Price":17.99,
+    "Supplier":"Protea Distributors"
+  },
+  {
+    "Product_ID":"P005",
+    "Product Name":"Rooibos Tea 80s",
+    "Category":"Groceries",
+    "Unit Price":34.99,
+    "Supplier":null
+  },
+  {
+    "Product_ID":"P006",
+    "Product Name":"Peanut Butter 400g",
+    "Category":"Groceries",
+    "Unit Price":39.99,
+    "Supplier":"Cape Trade Partners"
+  },
+  {
+    "Product_ID":"P007",
+    "Product Name":"Orange Juice 1L",
+    "Category":"Beverages",
+    "Unit Price":24.99,
+    "Supplier":"Ubuntu Wholesale"
+  },
+  {
+    "Product_ID":"P008",
+    "Product Name":"Still Water 1.5L",
+    "Category":"BEVERAGES",
+    "Unit Price":12.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P009",
+    "Product Name":"Cola 2L",
+    "Category":"Beverages",
+    "Unit Price":23.99,
+    "Supplier":"Ubuntu Wholesale"
+  },
+  {
+    "Product_ID":"P010",
+    "Product Name":"Instant Coffee 200g",
+    "Category":"Beverages",
+    "Unit Price":89.99,
+    "Supplier":"Ubuntu Wholesale"
+  },
+  {
+    "Product_ID":"P011",
+    "Product Name":"Washing Powder 2kg",
+    "Category":"Household",
+    "Unit Price":84.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P012",
+    "Product Name":"Dishwashing Liquid 750ml",
+    "Category":"  household",
+    "Unit Price":29.99,
+    "Supplier":"Cape Trade Partners"
+  },
+  {
+    "Product_ID":"P013",
+    "Product Name":"Toilet Paper 9s",
+    "Category":"Household",
+    "Unit Price":74.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P014",
+    "Product Name":"Bleach 750ml",
+    "Category":"Household",
+    "Unit Price":19.99,
+    "Supplier":"Cape Trade Partners"
+  },
+  {
+    "Product_ID":"P015",
+    "Product Name":"Bath Soap 4 Pack",
+    "Category":"Personal Care",
+    "Unit Price":36.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P016",
+    "Product Name":"Toothpaste 100ml",
+    "Category":"  personal care",
+    "Unit Price":22.99,
+    "Supplier":"Cape Trade Partners"
+  },
+  {
+    "Product_ID":"P017",
+    "Product Name":"Body Lotion 400ml",
+    "Category":"Personal Care",
+    "Unit Price":54.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P018",
+    "Product Name":"Shampoo 400ml",
+    "Category":"Personal Care",
+    "Unit Price":49.99,
+    "Supplier":"Ubuntu Wholesale"
+  },
+  {
+    "Product_ID":"P019",
+    "Product Name":"AA Batteries 8 Pack",
+    "Category":"Electronics",
+    "Unit Price":79.99,
+    "Supplier":null
+  },
+  {
+    "Product_ID":"P020",
+    "Product Name":"LED Bulb 9W",
+    "Category":"Electronics",
+    "Unit Price":34.99,
+    "Supplier":"Protea Distributors"
+  },
+  {
+    "Product_ID":"P021",
+    "Product Name":"USB Cable",
+    "Category":"Electronics",
+    "Unit Price":59.99,
+    "Supplier":"Highveld Supply Co"
+  },
+  {
+    "Product_ID":"P022",
+    "Product Name":"Earphones",
+    "Category":"Electronics",
+    "Unit Price":99.99,
+    "Supplier":"Protea Distributors"
+  },
+  {
+    "Product_ID":"P003",
+    "Product Name":"Sunflower Oil 2L",
+    "Category":"Groceries",
+    "Unit Price":69.99,
+    "Supplier":"Highveld Supply Co"
+  }
+]
