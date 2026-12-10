@@ -1,6 +1,6 @@
 # GrandOak Market: Data Preparation and Integration
 
-CAPACITI DEMAND 2, Practical Project 1: Python Data Preparation and Data Sources.
+Practical Project 1: Python Data Preparation and Data Sources.
 
 > All data is **synthetic**, created for educational purposes. Findings do not describe a real business.
 
